@@ -8,18 +8,12 @@
   <style>
     :root {
       --bg-dark: #111317;
-      --bg-card: #1a1d24;
       --bg-light: #f8f9fa;
       --gold: #d4af37;
-      --bronze: #b87333;
       --text-main: #1f2937;
       --text-muted: #6b7280;
       --text-light: #f3f4f6;
       --border: #e5e7eb;
-    }
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 76px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -35,18 +29,26 @@
     header {
       background: var(--bg-dark);
       color: var(--text-light);
-      padding: 18px 0;
+      padding: 16px 0;
       border-bottom: 1px solid #262a33;
       position: sticky;
       top: 0;
-      z-index: 999;
+      z-index: 9999;
     }
     .nav-wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
-    .brand { font-size: 1.35rem; font-weight: 700; letter-spacing: 1.5px; color: #ffffff; }
+    .brand { font-size: 1.35rem; font-weight: 700; letter-spacing: 1.5px; color: #ffffff; background: none; border: none; cursor: pointer; }
     .brand span { color: var(--gold); }
-    .nav-links { display: flex; gap: 20px; font-size: 0.9rem; color: #d1d5db; }
-    .nav-links a { cursor: pointer; padding: 4px 2px; transition: color 0.2s; }
-    .nav-links a:hover { color: var(--gold); }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .nav-btn {
+      background: none;
+      border: none;
+      color: #d1d5db;
+      font-size: 0.92rem;
+      font-family: inherit;
+      cursor: pointer;
+      padding: 6px 4px;
+    }
+    .nav-btn:hover { color: var(--gold); }
 
     /* Hero */
     .hero {
@@ -78,14 +80,18 @@
       border-radius: 6px;
       font-weight: 700;
       font-size: 0.95rem;
+      border: none;
+      cursor: pointer;
     }
     .btn-secondary {
       border: 1px solid #4b5563;
+      background: transparent;
       color: #ffffff;
       padding: 13px 26px;
       border-radius: 6px;
       font-weight: 600;
       font-size: 0.95rem;
+      cursor: pointer;
     }
 
     /* Trust Strip */
@@ -145,14 +151,14 @@
 <body>
 
   <!-- Header -->
-  <header>
+  <header id="mainHeader">
     <div class="container nav-wrap">
-      <a href="#top" onclick="goToSection(event, 'top')" class="brand">RISE UP <span>GLOBAL EXIM</span></a>
+      <button type="button" onclick="jumpTo('top')" class="brand">RISE UP <span>GLOBAL EXIM</span></button>
       <nav class="nav-links">
-        <a href="#catalog" onclick="goToSection(event, 'catalog')">Product Catalog</a>
-        <a href="#quality" onclick="goToSection(event, 'quality')">Quality &amp; Compliance</a>
-        <a href="#leadership" onclick="goToSection(event, 'leadership')">Technical Desk</a>
-        <a href="#contact" onclick="goToSection(event, 'contact')">Request Samples</a>
+        <button type="button" class="nav-btn" onclick="jumpTo('catalog')">Product Catalog</button>
+        <button type="button" class="nav-btn" onclick="jumpTo('quality')">Quality &amp; Compliance</button>
+        <button type="button" class="nav-btn" onclick="jumpTo('leadership')">Technical Desk</button>
+        <button type="button" class="nav-btn" onclick="jumpTo('contact')">Request Samples</button>
       </nav>
     </div>
   </header>
@@ -167,7 +173,7 @@
       </p>
       <div class="cta-group">
         <a href="mailto:dr.prashant@://riseupglobalexim.com" class="btn-primary">Order 10-Shade R&amp;D Sample Kit</a>
-        <a href="#catalog" onclick="goToSection(event, 'catalog')" class="btn-secondary">Explore Core SKUs</a>
+        <button type="button" onclick="jumpTo('catalog')" class="btn-secondary">Explore Core SKUs</button>
       </div>
     </div>
   </section>
@@ -236,4 +242,3 @@
             </tr>
             <tr>
               <td><span class="sku">RUGE-PP-202</span></td>
-              <td><strong>Warm Bronze Luster</strong></td>
