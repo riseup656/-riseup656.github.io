@@ -4,468 +4,640 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rise Up Global Exim | Cosmetic Pearl Pigments & Purified Iron Oxides</title>
-  <meta name="description" content="Rise Up Global Exim - Indian exporter of US FDA & EU compliant cosmetic muscovite pearl pigments and purified mineral iron oxides (CI 77491, CI 77492, CI 77499)." />
+  <meta name="description" content="Rise Up Global Exim - Indian exporter of cosmetic muscovite pearl pigments and purified mineral iron oxides (CI 77491, CI 77492, CI 77499). Request a 10-shade R&D sample kit." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-dark: #111317;
-      --bg-light: #f8f9fa;
-      --gold: #d4af37;
-      --text-main: #1f2937;
-      --text-muted: #6b7280;
-      --text-light: #f3f4f6;
-      --border: #e5e7eb;
+      --paper: #f3f1ef;
+      --paper-2: #eae6e2;
+      --ink: #2a201c;
+      --muted: #6a5f5a;
+      --line: #d9d2cc;
+      --accent: #d8bd85;
+      --on-accent: #2a201c;
+      --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+      --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      color: var(--text-main);
+      font-family: var(--body);
+      color: var(--ink);
+      background: var(--paper);
       line-height: 1.6;
-      background-color: #ffffff;
+      font-size: 1rem;
     }
-    a { text-decoration: none; color: inherit; }
-    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    section[id] { scroll-margin-top: 76px; }
 
     /* Header */
-    header {
-      background: var(--bg-dark);
-      color: var(--text-light);
-      padding: 16px 0;
-      border-bottom: 1px solid #262a33;
-      position: sticky;
-      top: 0;
-      z-index: 9999;
+    .site-header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(243, 241, 239, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
     }
-    .nav-wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
-    .brand { font-size: 1.35rem; font-weight: 700; letter-spacing: 1.5px; color: #ffffff; background: none; border: none; cursor: pointer; font-family: inherit; }
-    .brand span { color: var(--gold); }
-    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
-    .nav-btn {
-      background: none;
-      border: none;
-      border-bottom: 2px solid transparent;
-      color: #d1d5db;
-      font-size: 0.92rem;
-      font-family: inherit;
-      cursor: pointer;
-      padding: 6px 4px;
-      transition: all 0.2s;
-    }
-    .nav-btn:hover, .nav-btn.active { color: var(--gold); border-bottom-color: var(--gold); }
+    .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
+    .brand { font-family: var(--display); font-weight: 800; font-size: 1.2rem; letter-spacing: -0.01em; text-decoration: none; }
+    .brand i { font-style: normal; display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); margin-right: 8px; transition: background 0.4s; box-shadow: inset 0 0 0 1px rgba(0,0,0,.15); }
+    .nav { display: flex; align-items: center; gap: 22px; }
+    .nav a { text-decoration: none; font-size: 0.92rem; color: var(--muted); }
+    .nav a:hover { color: var(--ink); }
+    .nav .nav-cta { background: var(--ink); color: var(--paper); padding: 8px 16px; border-radius: 999px; font-weight: 500; }
+    .nav .nav-cta:hover { color: var(--paper); background: #000; }
 
     /* Hero */
     .hero {
-      background: linear-gradient(135deg, #0f1115 0%, #1d212b 100%);
-      color: #ffffff;
-      padding: 64px 0;
-      text-align: center;
+      background: color-mix(in srgb, var(--accent) 16%, var(--paper));
+      transition: background 0.5s;
+      padding: 56px 0 48px;
+      border-bottom: 1px solid var(--line);
     }
-    .badge {
-      display: inline-block;
-      background: rgba(212, 175, 55, 0.15);
-      color: var(--gold);
-      border: 1px solid rgba(212, 175, 55, 0.4);
-      padding: 5px 14px;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.8px;
-      margin-bottom: 18px;
-      text-transform: uppercase;
+    .hero-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: center; }
+    .hero h1 {
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: clamp(2.3rem, 4.6vw, 3.9rem);
+      line-height: 1.03;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
     }
-    .hero h1 { font-size: 2.2rem; max-width: 820px; margin: 0 auto 16px; line-height: 1.25; }
-    .hero p { font-size: 1.02rem; color: #d1d5db; max-width: 700px; margin: 0 auto 28px; }
-    .cta-group { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
-    .btn-primary {
-      background: var(--gold);
-      color: #111317;
-      padding: 13px 26px;
-      border-radius: 6px;
-      font-weight: 700;
-      font-size: 0.95rem;
-      border: none;
-      cursor: pointer;
-      font-family: inherit;
+    .hero p.lead { color: var(--muted); font-size: 1.05rem; max-width: 460px; margin-bottom: 28px; }
+    .btn {
+      display: inline-block; border: 0; cursor: pointer; font-family: var(--body);
+      font-size: 0.95rem; font-weight: 600; padding: 13px 24px; border-radius: 999px; text-decoration: none;
     }
-    .btn-secondary {
-      border: 1px solid #4b5563;
-      background: transparent;
-      color: #ffffff;
-      padding: 13px 26px;
-      border-radius: 6px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      cursor: pointer;
-      font-family: inherit;
-    }
+    .btn-solid { background: var(--accent); color: var(--on-accent); box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); transition: background .4s, color .4s; }
+    .btn-solid:hover { filter: brightness(0.95); }
+    .btn-ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+    .btn-ghost:hover { background: var(--ink); color: var(--paper); }
+    .btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
 
-    /* Trust Strip */
-    .trust-strip { background: var(--bg-light); border-bottom: 1px solid var(--border); padding: 22px 0; }
-    .trust-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; text-align: center; }
-    .trust-item strong { display: block; font-size: 0.95rem; color: #111827; }
-    .trust-item span { font-size: 0.82rem; color: var(--text-muted); }
-
-    /* Sections */
-    section { padding: 56px 0; }
-    .section-title { text-align: center; margin-bottom: 36px; }
-    .section-title h2 { font-size: 1.85rem; color: #111827; margin-bottom: 8px; }
-    .section-title p { color: var(--text-muted); max-width: 650px; margin: 0 auto; font-size: 0.98rem; }
-
-    /* Catalog Table */
-    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; }
-    th { background: var(--bg-dark); color: #ffffff; padding: 13px 16px; font-weight: 600; white-space: nowrap; }
-    td { padding: 12px 16px; border-bottom: 1px solid var(--border); }
-    tr:nth-child(even) { background: #f9fafb; }
-    .sku { font-family: monospace; font-weight: 700; color: #92400e; background: #fef3c7; padding: 3px 7px; border-radius: 4px; white-space: nowrap; }
-    .table-note { font-size: 0.82rem; color: var(--text-muted); margin-top: 12px; text-align: center; }
-
-    /* Quality & Compliance */
-    .tech-bg { background: var(--bg-light); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
-    .card { background: #ffffff; padding: 26px; border-radius: 8px; border: 1px solid var(--border); }
-    .card h3 { font-size: 1.1rem; margin-bottom: 10px; color: #111827; }
-    .card p { font-size: 0.92rem; color: var(--text-muted); }
-
-    /* Technical Desk & Leadership */
-    .leader-box {
-      background: var(--bg-dark);
-      color: #ffffff;
-      border-radius: 10px;
-      padding: 36px;
+    /* Shade palette */
+    .tray {
+      position: relative;
+      background: #2a201c;
+      border-radius: 28px;
+      padding: 26px 22px 18px;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 28px;
-      align-items: start;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 18px 14px;
+      overflow: hidden;
+      box-shadow: 0 24px 40px -24px rgba(42, 32, 28, 0.6);
     }
-    .leader-box h3 { color: var(--gold); font-size: 1.3rem; margin-bottom: 10px; }
-    .leader-box p { color: #d1d5db; font-size: 0.93rem; margin-bottom: 10px; }
-    .leader-box ul { list-style: none; color: #d1d5db; font-size: 0.93rem; }
-    .leader-box li { padding: 5px 0 5px 18px; position: relative; }
-    .leader-box li::before { content: "\2713"; color: var(--gold); position: absolute; left: 0; }
+    .tray::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,.18) 50%, transparent 65%);
+      transform: translateX(-120%);
+      animation: sheen 1.8s 0.5s ease-out 1 forwards;
+    }
+    @keyframes sheen { to { transform: translateX(120%); } }
+    .pan-cell { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+    .pan {
+      --gloss: 0.8;
+      width: 100%; aspect-ratio: 1; border-radius: 50%; border: 0; cursor: pointer; padding: 0;
+      background:
+        radial-gradient(circle at var(--mx, 32%) var(--my, 28%), rgba(255,255,255,var(--gloss)) 0, rgba(255,255,255,0) 40%),
+        conic-gradient(from 200deg, var(--c), var(--c2), var(--c), var(--c2), var(--c));
+      box-shadow: inset 0 0 0 5px rgba(0,0,0,.18), inset 0 -6px 10px rgba(0,0,0,.18);
+      transition: transform 0.2s;
+    }
+    .pan[data-matte="1"] { --gloss: 0.16; }
+    .pan:hover { transform: scale(1.05); }
+    .pan[aria-pressed="true"] { outline: 3px solid #f3f1ef; outline-offset: 4px; }
+    .pan-name { font-size: 0.72rem; color: #cfc6c0; text-align: center; line-height: 1.25; min-height: 2em; }
 
-    /* Request Samples & Contact */
-    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
-    .contact-card { background: var(--bg-light); padding: 28px; border-radius: 8px; border: 1px solid var(--border); }
-    .contact-card h4 { margin-bottom: 12px; font-size: 1.12rem; color: #111827; }
-    .contact-card p { font-size: 0.93rem; margin-bottom: 10px; color: #374151; }
-    .mail-link { color: #b45309; font-weight: 600; text-decoration: underline; }
+    /* Shade detail band */
+    .detail {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: 1.2fr 1.2fr 1.2fr 1fr;
+      gap: 32px;
+      padding-top: 28px;
+      border-top: 1px solid color-mix(in srgb, var(--ink) 22%, transparent);
+    }
+    .detail h2 { font-family: var(--display); font-size: 1.7rem; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .sku { display: inline-block; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.82rem; font-weight: 600; background: var(--ink); color: var(--paper); padding: 2px 9px; border-radius: 4px; }
+    .detail dt { font-size: 0.8rem; color: var(--muted); margin-bottom: 2px; }
+    .detail dd { font-size: 0.95rem; margin-bottom: 14px; }
+    .tints { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; }
+    .tint-row { display: flex; align-items: center; gap: 10px; font-size: 0.78rem; color: var(--muted); }
+    .tint-bar { flex: 1; height: 22px; border-radius: 11px; background: #ead2bf; position: relative; overflow: hidden; }
+    .tint-bar span { position: absolute; inset: 0; background: var(--accent); transition: background 0.4s; }
+    .tint-note { font-size: 0.75rem; color: var(--muted); margin-bottom: 14px; }
 
-    form label { display: block; font-size: 0.85rem; font-weight: 600; margin: 12px 0 4px; color: #374151; }
+    /* Proof strip */
+    .proof { background: var(--ink); color: #eae3de; }
+    .proof .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .proof-item { padding: 26px 22px; border-left: 1px solid rgba(255,255,255,.14); }
+    .proof-item:first-child { border-left: 0; padding-left: 0; }
+    .proof-item strong { display: block; font-family: var(--display); font-size: 1.02rem; margin-bottom: 4px; color: #fff; }
+    .proof-item span { font-size: 0.86rem; color: #b9aea7; }
+
+    /* Generic section */
+    .block { padding: 80px 0; }
+    .block-head { max-width: 640px; margin-bottom: 36px; }
+    .block-head h2 { font-family: var(--display); font-size: clamp(1.8rem, 3vw, 2.5rem); line-height: 1.08; letter-spacing: -0.025em; margin-bottom: 12px; }
+    .block-head p { color: var(--muted); }
+
+    /* Catalog */
+    .chips { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+    .chip { border: 1.5px solid var(--ink); background: transparent; color: var(--ink); font-family: var(--body); font-size: 0.88rem; padding: 6px 16px; border-radius: 999px; cursor: pointer; }
+    .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+    .table-wrap { overflow-x: auto; border-top: 2px solid var(--ink); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; text-align: left; min-width: 760px; }
+    th { font-weight: 600; font-size: 0.82rem; color: var(--muted); padding: 12px 14px; border-bottom: 1px solid var(--line); }
+    td { padding: 14px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+    tbody tr:hover { background: var(--paper-2); }
+    .dot { display: inline-block; width: 26px; height: 26px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(0,0,0,.18); vertical-align: middle; }
+    .link-btn { border: 0; background: none; font-family: var(--body); font-size: 0.88rem; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+    .table-note { margin-top: 14px; font-size: 0.85rem; color: var(--muted); }
+
+    /* Process */
+    .process { background: var(--paper-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .steps { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); counter-reset: s; position: relative; }
+    .steps::before { content: ""; position: absolute; top: 17px; left: 17px; right: 17px; height: 2px; background: var(--ink); }
+    .steps li { counter-increment: s; position: relative; padding: 52px 22px 0 0; }
+    .steps li::before {
+      content: counter(s);
+      position: absolute; top: 0; left: 0; width: 36px; height: 36px; border-radius: 50%;
+      background: var(--accent); color: var(--on-accent); font-family: var(--display); font-weight: 800;
+      display: grid; place-items: center; box-shadow: 0 0 0 2px var(--ink); transition: background .4s, color .4s;
+    }
+    .steps h3 { font-family: var(--display); font-size: 1.12rem; margin-bottom: 6px; }
+    .steps p { font-size: 0.92rem; color: var(--muted); }
+
+    /* Quality */
+    .quality-grid { display: grid; grid-template-columns: 4fr 7fr; gap: 56px; }
+    .quality-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
+    .q-item { padding: 20px 0; border-top: 1px solid var(--line); }
+    .q-item h3 { font-family: var(--display); font-size: 1.05rem; margin-bottom: 6px; }
+    .q-item p { font-size: 0.92rem; color: var(--muted); }
+
+    /* Technical desk */
+    .desk { background: var(--ink); color: #eae3de; }
+    .desk .block-head p { color: #b9aea7; }
+    .desk .block-head h2 { color: #fff; }
+    .desk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+    .desk-grid h3 { font-family: var(--display); font-size: 1.15rem; color: var(--accent); margin-bottom: 10px; transition: color .4s; }
+    .desk-grid p, .desk-grid li { font-size: 0.93rem; color: #cfc6c0; margin-bottom: 8px; }
+    .desk-grid ul { list-style: none; }
+    .desk-grid li { padding-left: 16px; position: relative; }
+    .desk-grid li::before { content: ""; position: absolute; left: 0; top: 0.65em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+
+    /* Contact */
+    .contact-grid { display: grid; grid-template-columns: 7fr 5fr; gap: 56px; }
+    form label { display: block; font-size: 0.85rem; font-weight: 600; margin: 14px 0 5px; }
     form input, form select, form textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid #d1d5db;
-      border-radius: 6px;
-      font-family: inherit;
-      font-size: 0.92rem;
-      background: #ffffff;
+      width: 100%; padding: 11px 13px; border: 1.5px solid var(--ink); border-radius: 10px;
+      font-family: var(--body); font-size: 0.95rem; background: #fff; color: var(--ink);
     }
-    form textarea { min-height: 90px; resize: vertical; }
-    form button { margin-top: 18px; width: 100%; }
-    .form-msg { margin-top: 12px; font-size: 0.85rem; color: #065f46; display: none; }
+    form textarea { min-height: 110px; resize: vertical; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    form .btn { margin-top: 20px; }
+    .form-msg { margin-top: 12px; font-size: 0.88rem; display: none; }
+    .contact-info p { margin-bottom: 14px; }
+    .contact-info .label { display: block; font-size: 0.8rem; color: var(--muted); }
+    .contact-info a { font-weight: 600; }
 
-    footer { background: #0b0d10; color: #9ca3af; text-align: center; padding: 24px 0; font-size: 0.85rem; }
-    footer p + p { margin-top: 6px; font-size: 0.78rem; }
+    footer { border-top: 1px solid var(--line); padding: 28px 0; font-size: 0.85rem; color: var(--muted); }
+    footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+      .detail { grid-template-columns: 1fr 1fr; }
+      .proof .wrap { grid-template-columns: 1fr 1fr; }
+      .proof-item:nth-child(3) { border-left: 0; padding-left: 0; }
+      .steps { grid-template-columns: 1fr 1fr; row-gap: 32px; }
+      .steps::before { display: none; }
+      .quality-grid, .contact-grid { grid-template-columns: 1fr; gap: 32px; }
+      .desk-grid { grid-template-columns: 1fr; }
+    }
     @media (max-width: 640px) {
-      .hero h1 { font-size: 1.75rem; }
-      section { padding: 40px 0; }
+      .nav a:not(.nav-cta) { display: none; }
+      .block { padding: 56px 0; }
+      .tray { gap: 12px 8px; padding: 18px 14px; }
+      .pan-name { display: none; }
+      .detail { grid-template-columns: 1fr; }
+      .quality-list { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tray::after { animation: none; display: none; }
+      * { transition: none !important; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Header -->
-  <header id="mainHeader">
-    <div class="container nav-wrap">
-      <button type="button" onclick="showTab('all', this)" class="brand">RISE UP <span>GLOBAL EXIM</span></button>
-      <nav class="nav-links">
-        <button type="button" class="nav-btn active" onclick="showTab('all', this)">All Sections</button>
-        <button type="button" class="nav-btn" onclick="showTab('catalog', this)">Product Catalog</button>
-        <button type="button" class="nav-btn" onclick="showTab('quality', this)">Quality &amp; Compliance</button>
-        <button type="button" class="nav-btn" onclick="showTab('leadership', this)">Technical Desk</button>
-        <button type="button" class="nav-btn" onclick="showTab('contact', this)">Request Samples</button>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top"><i></i>Rise Up Global Exim</a>
+      <nav class="nav" aria-label="Main">
+        <a href="#catalog">Products</a>
+        <a href="#process">Samples</a>
+        <a href="#quality">Quality</a>
+        <a href="#desk">Technical desk</a>
+        <a class="nav-cta" href="#contact">Request samples</a>
       </nav>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section id="top" class="hero">
-    <div class="container">
-      <div class="badge">US FDA &amp; EU Cosmetic Compliant • RMI Traceable</div>
-      <h1>Precision Cosmetic Pearl Pigments &amp; Purified Mineral Iron Oxides</h1>
-      <p>
-        Technically vetted muscovite effect pigments and ultra-pure cosmetic iron oxides (CI 77491, CI 77492, CI 77499) engineered for global color-cosmetic formulators, OEM/ODM labs, and private-label beauty brands.
-      </p>
-      <div class="cta-group">
-        <button type="button" onclick="showTab('contact', null)" class="btn-primary">Order 10-Shade R&amp;D Sample Kit</button>
-        <button type="button" onclick="showTab('catalog', null)" class="btn-secondary">Explore Core SKUs</button>
-      </div>
-    </div>
-  </section>
+  <main id="top">
 
-  <!-- Trust Strip -->
-  <div class="trust-strip">
-    <div class="container trust-grid">
-      <div class="trust-item">
-        <strong>ICP-MS Heavy-Metal Verified</strong>
-        <span>Pb &lt;10 ppm | As &lt;3 ppm | Hg &lt;1 ppm | Cd &lt;3 ppm</span>
-      </div>
-      <div class="trust-item">
-        <strong>PhD Powder Characterization</strong>
-        <span>Lot-by-lot PSD (D10/D50/D90) &amp; optical shade audit</span>
-      </div>
-      <div class="trust-item">
-        <strong>Ethical Mica Traceability</strong>
-        <span>100% Responsible Mica Initiative (RMI) aligned</span>
-      </div>
-      <div class="trust-item">
-        <strong>Agile Air-Cargo Dispatch</strong>
-        <span>5 kg – 25 kg neutral drums | 48-hr DHL sample dispatch</span>
-      </div>
-    </div>
-  </div>
+    <!-- Hero + shade lab -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <h1 id="hero-title">Pearl pigments and iron oxides for color cosmetics</h1>
+            <p class="lead">Muscovite effect pigments and purified iron oxides (CI 77491, CI 77492, CI 77499) for formulators, OEM/ODM labs and private-label brands. Pick a shade to see its grade.</p>
+            <div class="btn-row">
+              <button type="button" class="btn btn-solid" onclick="requestKit()">Order the 10-shade sample kit</button>
+              <a class="btn btn-ghost" href="#catalog">See all grades</a>
+            </div>
+          </div>
+          <div>
+            <div class="tray" id="tray" role="group" aria-label="Choose a shade"></div>
+          </div>
+        </div>
 
-  <!-- Section 1: Product Catalog -->
-  <section id="catalog" class="page-section">
-    <div class="container">
-      <div class="section-title">
-        <h2>Core Export Portfolio (10 High-Demand SKUs)</h2>
-        <p>Standardized cosmetic-grade grades ready for rapid lab evaluation and recurring air-freight supply from Mumbai Air Cargo Hub.</p>
+        <div class="detail" aria-live="polite">
+          <div>
+            <h2 id="d-name">Champagne Gold</h2>
+            <span class="sku" id="d-sku">RUGE-PP-103</span>
+          </div>
+          <dl>
+            <dt>Composition (INCI)</dt>
+            <dd id="d-inci"></dd>
+            <dt>Particle size</dt>
+            <dd id="d-size"></dd>
+          </dl>
+          <dl>
+            <dt>Used in</dt>
+            <dd id="d-apps"></dd>
+          </dl>
+          <div>
+            <div class="tints" aria-hidden="true">
+              <div class="tint-row"><span>Full</span><div class="tint-bar"><span style="opacity:1"></span></div></div>
+              <div class="tint-row"><span>60%</span><div class="tint-bar"><span style="opacity:.6"></span></div></div>
+              <div class="tint-row"><span>30%</span><div class="tint-bar"><span style="opacity:.3"></span></div></div>
+            </div>
+            <p class="tint-note">On-screen preview only. Real shade varies with base and loading.</p>
+            <button type="button" class="btn btn-solid" id="d-request">Request this sample</button>
+          </div>
+        </div>
       </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>SKU Code</th>
-              <th>Commercial Grade</th>
-              <th>INCI Composition</th>
-              <th>Particle Size</th>
-              <th>Key Cosmetic Applications</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><span class="sku">RUGE-PP-101</span></td>
-              <td><strong>Silken Satin White</strong></td>
-              <td>Mica (CI 77019), Titanium Dioxide (CI 77891)</td>
-              <td>5 – 25 &mu;m</td>
-              <td>Pressed powders, BB creams, luminous primers</td>
-            </tr>
-            <tr>
-              <td><span class="sku">RUGE-PP-102</span></td>
-              <td><strong>Diamond Silver Pearl</strong></td>
-              <td>Mica (CI 77019), Titanium Dioxide (CI 77891)</td>
-              <td>10 – 60 &mu;m</td>
-              <td>Eyeshadows, highlighters, nail lacquers</td>
-            </tr>
-            <tr>
-              <td><span class="sku">RUGE-PP-103</span></td>
-              <td><strong>Champagne Gold</strong></td>
-              <td>Mica (CI 77019), Titanium Dioxide (CI 77891), Iron Oxides (CI 77491)</td>
-              <td>10 – 60 &mu;m</td>
-              <td>Highlighters, lipsticks, eyeshadows</td>
-            </tr>
-            <tr>
-              <td><span class="sku">RUGE-PP-104</span></td>
-              <td><strong>Rose Gold Shimmer</strong></td>
-              <td>Mica (CI 77019), Titanium Dioxide (CI 77891), Iron Oxides (CI 77491)</td>
-              <td>10 – 45 &mu;m</td>
-              <td>Blushes, lip glosses, body shimmer</td>
-            </tr>
-            <tr>
-              <td><span class="sku">RUGE-PP-105</span></td>
-              <td><strong>Copper Glow</strong></td>
-              <td>Mica (CI 77019), Iron Oxides (CI 77491), Titanium Dioxide (CI 77891)</td>
-              <td>10 – 60 &mu;m</td>
-              <td>Bronzers, eyeshadows, nail lacquers</td>
-            </tr>
-            <tr>
-              <td><span class="sku">RUGE-PP-106</span></td>
-              <td><strong>Bronze Sunset Pearl</strong></td>
-              <td>Mica (CI 77019), Iron Oxides (CI 77491, CI 77499), Titanium Dioxide (CI 77891)</td>
-              <td>10 – 60 &mu;m</td>
-              <td>Bronzers, contour powders, eyeliners</td>
-            </tr>
-            <tr>
-              <td><span class="sku">RUGE-IO-201</span></td>
-              <td><strong>Purified Yellow Iron Oxide</strong></td>
-              <td>Iron Oxides (CI 77492)</td>
-              <td>Micronized (per COA)</td>
-              <td>Foundations, concealers, skin-tone matching</td>
-            </tr>
-            <tr>
-              <td><span class="sku">RUGE-IO-202</span></td>
-              <td><strong>Purified Red Iron Oxide</strong></td>
-              <td>Iron Oxides (CI 77491)</td>
-              <td>Micronized (per COA)</td>
-              <td>Lipsticks, blushes, foundations</td>
-            </tr>
-            <tr>
-              <td><span class="sku">RUGE-IO-203</span></td>
-              <td><strong>Purified Black Iron Oxide</strong></td>
-              <td>Iron Oxides (CI 77499)</td>
-              <td>Micronized (per COA)</td>
-              <td>Eyeliners, mascaras, brow products</td>
-            </tr>
-            <tr>
-              <td><span class="sku">RUGE-IO-204</span></td>
-              <td><strong>Universal Brown Iron Oxide Blend</strong></td>
-              <td>Iron Oxides (CI 77491, CI 77492, CI 77499)</td>
-              <td>Micronized (per COA)</td>
-              <td>Brow powders, contour, foundation shade adjustment</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="table-note">Custom shades, particle-size cuts and private-label packing available on request.</p>
-    </div>
-  </section>
+    </section>
 
-  <!-- Section 2: Quality & Compliance -->
-  <section id="quality" class="page-section tech-bg">
-    <div class="container">
-      <div class="section-title">
-        <h2>Quality &amp; Compliance</h2>
-        <p>Every lot is tested, documented and traceable before it leaves our facility.</p>
-      </div>
-      <div class="cards-grid">
-        <div class="card">
-          <h3>Heavy-Metal Testing</h3>
-          <p>Each batch is verified by ICP-MS against cosmetic limits for lead, arsenic, mercury and cadmium, with results issued on the Certificate of Analysis.</p>
+    <!-- Proof strip -->
+    <div class="proof">
+      <div class="wrap">
+        <div class="proof-item">
+          <strong>ICP-MS heavy-metal tested</strong>
+          <span>Pb &lt;10 ppm, As &lt;3 ppm, Hg &lt;1 ppm, Cd &lt;3 ppm</span>
         </div>
-        <div class="card">
-          <h3>Regulatory Alignment</h3>
-          <p>Materials are supplied to meet US FDA color-additive and EU Cosmetics Regulation requirements. Regulatory documents are available for your formulation team.</p>
+        <div class="proof-item">
+          <strong>Lot-by-lot powder checks</strong>
+          <span>Particle size (D10/D50/D90) and optical shade audit</span>
         </div>
-        <div class="card">
-          <h3>Particle &amp; Shade Control</h3>
-          <p>Particle size distribution (D10 / D50 / D90) and optical shade are checked lot by lot to keep color and effect consistent across repeat orders.</p>
+        <div class="proof-item">
+          <strong>Traceable mica</strong>
+          <span>Responsible Mica Initiative aligned sourcing</span>
         </div>
-        <div class="card">
-          <h3>Ethical Mica Sourcing</h3>
-          <p>Mica is sourced with Responsible Mica Initiative aligned traceability, supporting your brand's sustainability and supply-chain audits.</p>
-        </div>
-        <div class="card">
-          <h3>Documentation Pack</h3>
-          <p>COA, MSDS/SDS, TDS, INCI declaration and origin documents accompany every shipment on request.</p>
-        </div>
-        <div class="card">
-          <h3>Batch Traceability</h3>
-          <p>Every drum carries a lot number linked to raw-material records, so any batch can be traced end to end.</p>
+        <div class="proof-item">
+          <strong>Ships by air from Mumbai</strong>
+          <span>5 kg to 25 kg neutral drums, samples within 48 hours</span>
         </div>
       </div>
     </div>
-  </section>
 
-  <!-- Section 3: Technical Desk -->
-  <section id="leadership" class="page-section">
-    <div class="container">
-      <div class="section-title">
-        <h2>Technical Desk</h2>
-        <p>Formulation-level support for R&amp;D chemists and sourcing teams.</p>
+    <!-- Catalog -->
+    <section class="block" id="catalog" aria-labelledby="catalog-title">
+      <div class="wrap">
+        <div class="block-head">
+          <h2 id="catalog-title">Ten grades, ready for lab evaluation</h2>
+          <p>Standard cosmetic grades for pressed powders, lip, eye, face and nail products. Custom shades and particle-size cuts on request.</p>
+        </div>
+        <div class="chips" role="group" aria-label="Filter products">
+          <button type="button" class="chip" data-filter="all" aria-pressed="true">All grades</button>
+          <button type="button" class="chip" data-filter="pearl" aria-pressed="false">Pearl pigments</button>
+          <button type="button" class="chip" data-filter="oxide" aria-pressed="false">Iron oxides</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col"><span class="sr-only"></span>Shade</th>
+                <th scope="col">SKU</th>
+                <th scope="col">Grade</th>
+                <th scope="col">INCI composition</th>
+                <th scope="col">Particle size</th>
+                <th scope="col">Applications</th>
+                <th scope="col"></th>
+              </tr>
+            </thead>
+            <tbody id="catalog-body"></tbody>
+          </table>
+        </div>
+        <p class="table-note">Specifications are indicative. The certificate of analysis for each lot is the reference.</p>
       </div>
-      <div class="leader-box">
-        <div>
-          <h3>Technical Support</h3>
-          <p>Our technical team helps you choose grades, match shades and troubleshoot dispersion or stability in pressed powders, liquids and lip products.</p>
-          <p>Send us your target shade or reference sample and we will recommend a starting grade and usage level.</p>
-        </div>
-        <div>
-          <h3>What We Help With</h3>
-          <ul>
-            <li>Shade matching and custom blends</li>
-            <li>Particle-size selection by product type</li>
-            <li>Regulatory and INCI documentation</li>
-            <li>Sample-to-bulk scale-up</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Supply &amp; Logistics</h3>
-          <p>Neutral packing in 5 kg to 25 kg drums, dispatched by air cargo from Mumbai. R&amp;D samples ship by courier within 48 hours of confirmation.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Section 4: Request Samples -->
-  <section id="contact" class="page-section tech-bg">
-    <div class="container">
-      <div class="section-title">
-        <h2>Request Samples &amp; Quotation</h2>
-        <p>Tell us what you are developing and we will respond with a sample plan and pricing.</p>
+    <!-- Sample process -->
+    <section class="block process" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="block-head">
+          <h2 id="process-title">From enquiry to your lab bench</h2>
+          <p>A short path from the shade you need to a sample in your hands.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Send your brief</h3>
+            <p>Tell us the product type, target shade and expected volume.</p>
+          </li>
+          <li>
+            <h3>We match the grade</h3>
+            <p>Our technical desk suggests grades and a starting usage level.</p>
+          </li>
+          <li>
+            <h3>Samples ship</h3>
+            <p>R&amp;D samples go out by courier within 48 hours of confirmation.</p>
+          </li>
+          <li>
+            <h3>Bulk by air cargo</h3>
+            <p>Approved grades supply in 5 kg to 25 kg drums from Mumbai.</p>
+          </li>
+        </ol>
       </div>
-      <div class="contact-grid">
-        <div class="contact-card">
-          <h4>Send an Enquiry</h4>
+    </section>
+
+    <!-- Quality -->
+    <section class="block" id="quality" aria-labelledby="quality-title">
+      <div class="wrap quality-grid">
+        <div class="block-head">
+          <h2 id="quality-title">Tested and documented before it ships</h2>
+          <p>Every lot leaves with the paperwork your quality and regulatory teams ask for.</p>
+        </div>
+        <div class="quality-list">
+          <div class="q-item">
+            <h3>Heavy-metal testing</h3>
+            <p>Each batch is verified by ICP-MS for lead, arsenic, mercury and cadmium, with results on the certificate of analysis.</p>
+          </div>
+          <div class="q-item">
+            <h3>Regulatory alignment</h3>
+            <p>Supplied to meet US FDA color-additive and EU Cosmetics Regulation requirements. Documents available to your formulation team.</p>
+          </div>
+          <div class="q-item">
+            <h3>Particle and shade control</h3>
+            <p>Particle size distribution and optical shade are checked lot by lot so repeat orders match.</p>
+          </div>
+          <div class="q-item">
+            <h3>Ethical mica sourcing</h3>
+            <p>Responsible Mica Initiative aligned traceability supports your supply-chain audits.</p>
+          </div>
+          <div class="q-item">
+            <h3>Documentation pack</h3>
+            <p>COA, SDS, TDS, INCI declaration and origin documents with each shipment on request.</p>
+          </div>
+          <div class="q-item">
+            <h3>Batch traceability</h3>
+            <p>Each drum carries a lot number linked to raw-material records.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical desk -->
+    <section class="block desk" id="desk" aria-labelledby="desk-title">
+      <div class="wrap">
+        <div class="block-head">
+          <h2 id="desk-title">Talk to the technical desk</h2>
+          <p>Formulation-level support for R&amp;D chemists and sourcing teams.</p>
+        </div>
+        <div class="desk-grid">
+          <div>
+            <h3>Shade and grade selection</h3>
+            <p>Send a reference sample or target shade. We recommend a starting grade and usage level.</p>
+          </div>
+          <div>
+            <h3>What we help with</h3>
+            <ul>
+              <li>Shade matching and custom blends</li>
+              <li>Particle size by product type</li>
+              <li>Regulatory and INCI documents</li>
+              <li>Sample-to-bulk scale-up</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Supply and logistics</h3>
+            <p>Neutral packing in 5 kg to 25 kg drums, shipped by air cargo from Mumbai. Samples by courier within 48 hours of confirmation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="block" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="block-head">
+          <h2 id="contact-title">Request samples or a quotation</h2>
+          <p>Tell us what you are developing. We reply with a sample plan and pricing.</p>
+        </div>
+        <div class="contact-grid">
           <form id="enquiryForm" onsubmit="sendEnquiry(event)">
-            <label for="name">Your name</label>
-            <input type="text" id="name" required />
-            <label for="company">Company</label>
-            <input type="text" id="company" required />
-            <label for="email">Business email</label>
-            <input type="email" id="email" required />
-            <label for="country">Country</label>
-            <input type="text" id="country" />
+            <div class="form-row">
+              <div>
+                <label for="name">Your name</label>
+                <input type="text" id="name" required autocomplete="name" />
+              </div>
+              <div>
+                <label for="company">Company</label>
+                <input type="text" id="company" required autocomplete="organization" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="email">Business email</label>
+                <input type="email" id="email" required autocomplete="email" />
+              </div>
+              <div>
+                <label for="country">Country</label>
+                <input type="text" id="country" autocomplete="country-name" />
+              </div>
+            </div>
             <label for="interest">I am interested in</label>
             <select id="interest">
-              <option>10-Shade R&amp;D Sample Kit</option>
-              <option>Pearl Pigments</option>
-              <option>Purified Iron Oxides</option>
-              <option>Custom shade / private label</option>
+              <option>10-shade R&amp;D sample kit</option>
+              <option>A specific shade from the catalog</option>
+              <option>Pearl pigments</option>
+              <option>Purified iron oxides</option>
+              <option>Custom shade or private label</option>
             </select>
             <label for="message">Message</label>
-            <textarea id="message" placeholder="Application, target shade, monthly volume..."></textarea>
-            <button type="submit" class="btn-primary">Send Enquiry</button>
-            <p class="form-msg" id="formMsg">Opening your email app with the enquiry filled in.</p>
+            <textarea id="message" placeholder="Product type, target shade, monthly volume"></textarea>
+            <button type="submit" class="btn btn-solid">Send enquiry</button>
+            <p class="form-msg" id="formMsg">Opening your email app with the enquiry filled in. Press send there to finish.</p>
           </form>
-        </div>
-        <div class="contact-card">
-          <h4>Contact Details</h4>
-          <p><strong>Rise Up Global Exim</strong></p>
-          <p>Email: <a class="mail-link" href="mailto:export@riseupglobalexim.com">export@riseupglobalexim.com</a></p>
-          <p>Phone / WhatsApp: <a class="mail-link" href="tel:+919764499480">+91 97644 99480</a></p>
-          <p>Location: Pune, Maharashtra, India</p>
-          <p>Dispatch hub: Mumbai Air Cargo</p>
-          <p>Business hours: Mon – Sat, 10:00 – 18:00 IST</p>
+
+          <div class="contact-info">
+            <p><span class="label">Email</span><a href="mailto:export@riseupglobalexim.com">export@riseupglobalexim.com</a></p>
+            <p><span class="label">Phone and WhatsApp</span><a href="tel:+919764499480">+91 97644 99480</a></p>
+            <p><span class="label">Office</span>Pune, Maharashtra, India</p>
+            <p><span class="label">Dispatch</span>Mumbai Air Cargo</p>
+            <p><a class="btn btn-ghost" href="https://wa.me/919764499480" target="_blank" rel="noopener">Message on WhatsApp</a></p>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <footer>
-    <div class="container">
-      <p>&copy; 2026 Rise Up Global Exim. All rights reserved.</p>
-      <p>Product specifications are indicative. Refer to the Certificate of Analysis for each lot.</p>
+    <div class="wrap">
+      <span>&copy; 2026 Rise Up Global Exim. All rights reserved.</span>
+      <span>Specifications are indicative. See the certificate of analysis for each lot.</span>
     </div>
   </footer>
 
   <script>
-    function showTab(id, btn) {
-      var sections = document.querySelectorAll('.page-section');
-      var intro = document.querySelectorAll('.hero, .trust-strip');
+    /* ---- Edit this list to change products. Everything on the page reads from it. ---- */
+    var SHADES = [
+      { sku: "RUGE-PP-101", name: "Silken Satin White",        short: "Satin White",   group: "pearl", c: "#f1ede6", c2: "#ffffff", inci: "Mica (CI 77019), Titanium Dioxide (CI 77891)", size: "5 – 25 µm",  apps: "Pressed powders, BB creams, luminous primers" },
+      { sku: "RUGE-PP-102", name: "Diamond Silver Pearl",      short: "Silver Pearl",  group: "pearl", c: "#b9bec6", c2: "#eceff3", inci: "Mica (CI 77019), Titanium Dioxide (CI 77891)", size: "10 – 60 µm", apps: "Eyeshadows, highlighters, nail lacquers" },
+      { sku: "RUGE-PP-103", name: "Champagne Gold",            short: "Champagne",     group: "pearl", c: "#cfae6a", c2: "#f1deb0", inci: "Mica (CI 77019), Titanium Dioxide (CI 77891), Iron Oxides (CI 77491)", size: "10 – 60 µm", apps: "Highlighters, lipsticks, eyeshadows" },
+      { sku: "RUGE-PP-104", name: "Rose Gold Shimmer",         short: "Rose Gold",     group: "pearl", c: "#c9888a", c2: "#f0c3b8", inci: "Mica (CI 77019), Titanium Dioxide (CI 77891), Iron Oxides (CI 77491)", size: "10 – 45 µm", apps: "Blushes, lip glosses, body shimmer" },
+      { sku: "RUGE-PP-105", name: "Copper Glow",               short: "Copper",        group: "pearl", c: "#a85a33", c2: "#dd9566", inci: "Mica (CI 77019), Iron Oxides (CI 77491), Titanium Dioxide (CI 77891)", size: "10 – 60 µm", apps: "Bronzers, eyeshadows, nail lacquers" },
+      { sku: "RUGE-PP-106", name: "Bronze Sunset Pearl",       short: "Bronze",        group: "pearl", c: "#7d5230", c2: "#b88a5a", inci: "Mica (CI 77019), Iron Oxides (CI 77491, CI 77499), Titanium Dioxide (CI 77891)", size: "10 – 60 µm", apps: "Bronzers, contour powders, eyeliners" },
+      { sku: "RUGE-IO-201", name: "Purified Yellow Iron Oxide", short: "Yellow oxide", group: "oxide", c: "#c08e24", c2: "#d9ab45", inci: "Iron Oxides (CI 77492)", size: "Micronized (per COA)", apps: "Foundations, concealers, skin-tone matching" },
+      { sku: "RUGE-IO-202", name: "Purified Red Iron Oxide",    short: "Red oxide",    group: "oxide", c: "#96281e", c2: "#b8402f", inci: "Iron Oxides (CI 77491)", size: "Micronized (per COA)", apps: "Lipsticks, blushes, foundations" },
+      { sku: "RUGE-IO-203", name: "Purified Black Iron Oxide",  short: "Black oxide",  group: "oxide", c: "#26231f", c2: "#3d3833", inci: "Iron Oxides (CI 77499)", size: "Micronized (per COA)", apps: "Eyeliners, mascaras, brow products" },
+      { sku: "RUGE-IO-204", name: "Universal Brown Iron Oxide Blend", short: "Brown blend", group: "oxide", c: "#5f3d2b", c2: "#7d5740", inci: "Iron Oxides (CI 77491, CI 77492, CI 77499)", size: "Micronized (per COA)", apps: "Brow powders, contour, foundation shade adjustment" }
+    ];
 
-      document.querySelectorAll('.nav-btn').forEach(function (b) {
-        b.classList.remove('active');
-        var oc = b.getAttribute('onclick') || '';
-        if (oc.indexOf("'" + id + "'") > -1) { b.classList.add('active'); }
-      });
+    var current = 2;
+    var root = document.documentElement;
+    var tray = document.getElementById('tray');
 
-      if (id === 'all') {
-        sections.forEach(function (s) { s.style.display = ''; });
-        intro.forEach(function (el) { el.style.display = ''; });
-      } else {
-        intro.forEach(function (el) { el.style.display = 'none'; });
-        sections.forEach(function (s) {
-          s.style.display = (s.id === id) ? '' : 'none';
-        });
-      }
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+    function luminance(hex) {
+      var n = parseInt(hex.slice(1), 16);
+      var r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
+      return (0.299 * r + 0.587 * g + 0.114 * b) / 255;
     }
+
+    function buildTray() {
+      SHADES.forEach(function (s, i) {
+        var cell = document.createElement('div');
+        cell.className = 'pan-cell';
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'pan';
+        b.style.setProperty('--c', s.c);
+        b.style.setProperty('--c2', s.c2);
+        if (s.group === 'oxide') b.setAttribute('data-matte', '1');
+        b.setAttribute('aria-label', s.name + ', ' + s.sku);
+        b.setAttribute('aria-pressed', 'false');
+        b.addEventListener('click', function () { select(i); });
+        var label = document.createElement('span');
+        label.className = 'pan-name';
+        label.textContent = s.short;
+        cell.appendChild(b);
+        cell.appendChild(label);
+        tray.appendChild(cell);
+      });
+    }
+
+    function select(i) {
+      current = i;
+      var s = SHADES[i];
+      root.style.setProperty('--accent', s.c2 === '#ffffff' ? s.c : (s.group === 'pearl' ? s.c : s.c));
+      root.style.setProperty('--on-accent', luminance(s.c) > 0.55 ? '#2a201c' : '#ffffff');
+      document.getElementById('d-name').textContent = s.name;
+      document.getElementById('d-sku').textContent = s.sku;
+      document.getElementById('d-inci').textContent = s.inci;
+      document.getElementById('d-size').textContent = s.size;
+      document.getElementById('d-apps').textContent = s.apps;
+      tray.querySelectorAll('.pan').forEach(function (p, idx) {
+        p.setAttribute('aria-pressed', idx === i ? 'true' : 'false');
+      });
+    }
+
+    /* Light follows the pointer across the pans */
+    tray.addEventListener('pointermove', function (e) {
+      tray.querySelectorAll('.pan').forEach(function (p) {
+        var r = p.getBoundingClientRect();
+        var x = Math.max(0, Math.min(100, ((e.clientX - r.left) / r.width) * 100));
+        var y = Math.max(0, Math.min(100, ((e.clientY - r.top) / r.height) * 100));
+        p.style.setProperty('--mx', x + '%');
+        p.style.setProperty('--my', y + '%');
+      });
+    });
+    tray.addEventListener('pointerleave', function () {
+      tray.querySelectorAll('.pan').forEach(function (p) {
+        p.style.removeProperty('--mx');
+        p.style.removeProperty('--my');
+      });
+    });
+
+    /* Catalog table */
+    function buildTable() {
+      var body = document.getElementById('catalog-body');
+      SHADES.forEach(function (s, i) {
+        var tr = document.createElement('tr');
+        tr.setAttribute('data-group', s.group);
+        tr.innerHTML =
+          '<td><span class="dot" style="background:linear-gradient(135deg,' + s.c + ',' + s.c2 + ')"></span></td>' +
+          '<td><span class="sku">' + s.sku + '</span></td>' +
+          '<td><strong>' + s.name + '</strong></td>' +
+          '<td>' + s.inci + '</td>' +
+          '<td>' + s.size + '</td>' +
+          '<td>' + s.apps + '</td>' +
+          '<td><button type="button" class="link-btn" data-i="' + i + '">View shade</button></td>';
+        body.appendChild(tr);
+      });
+      body.addEventListener('click', function (e) {
+        var btn = e.target.closest('.link-btn');
+        if (!btn) return;
+        select(parseInt(btn.getAttribute('data-i'), 10));
+        document.getElementById('top').scrollIntoView();
+      });
+    }
+
+    document.querySelectorAll('.chip').forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        var f = chip.getAttribute('data-filter');
+        document.querySelectorAll('.chip').forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+        document.querySelectorAll('#catalog-body tr').forEach(function (tr) {
+          tr.style.display = (f === 'all' || tr.getAttribute('data-group') === f) ? '' : 'none';
+        });
+      });
+    });
+
+    /* Enquiry form */
+    function goToForm() { document.getElementById('contact').scrollIntoView(); }
+
+    function requestKit() {
+      document.getElementById('interest').selectedIndex = 0;
+      document.getElementById('message').value = 'Please send the 10-shade R&D sample kit.';
+      goToForm();
+    }
+
+    document.getElementById('d-request').addEventListener('click', function () {
+      var s = SHADES[current];
+      document.getElementById('interest').selectedIndex = 1;
+      document.getElementById('message').value = 'Sample request: ' + s.sku + ' ' + s.name + '.';
+      goToForm();
+    });
 
     function sendEnquiry(e) {
       e.preventDefault();
-      var v = function (i) { return document.getElementById(i).value; };
+      var v = function (id) { return document.getElementById(id).value; };
       var subject = 'Enquiry: ' + v('interest') + ' - ' + v('company');
       var body =
         'Name: ' + v('name') + '\n' +
@@ -478,6 +650,10 @@
       window.location.href = 'mailto:export@riseupglobalexim.com?subject=' +
         encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     }
+
+    buildTray();
+    buildTable();
+    select(current);
   </script>
 </body>
 </html>
