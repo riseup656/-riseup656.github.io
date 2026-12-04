@@ -36,7 +36,7 @@
       z-index: 9999;
     }
     .nav-wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
-    .brand { font-size: 1.35rem; font-weight: 700; letter-spacing: 1.5px; color: #ffffff; background: none; border: none; cursor: pointer; }
+    .brand { font-size: 1.35rem; font-weight: 700; letter-spacing: 1.5px; color: #ffffff; background: none; border: none; cursor: pointer; font-family: inherit; }
     .brand span { color: var(--gold); }
     .nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
     .nav-btn {
@@ -84,6 +84,7 @@
       font-size: 0.95rem;
       border: none;
       cursor: pointer;
+      font-family: inherit;
     }
     .btn-secondary {
       border: 1px solid #4b5563;
@@ -94,6 +95,7 @@
       font-weight: 600;
       font-size: 0.95rem;
       cursor: pointer;
+      font-family: inherit;
     }
 
     /* Trust Strip */
@@ -111,10 +113,11 @@
     /* Catalog Table */
     .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; }
     table { width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; }
-    th { background: var(--bg-dark); color: #ffffff; padding: 13px 16px; font-weight: 600; }
+    th { background: var(--bg-dark); color: #ffffff; padding: 13px 16px; font-weight: 600; white-space: nowrap; }
     td { padding: 12px 16px; border-bottom: 1px solid var(--border); }
     tr:nth-child(even) { background: #f9fafb; }
-    .sku { font-family: monospace; font-weight: 700; color: #92400e; background: #fef3c7; padding: 3px 7px; border-radius: 4px; }
+    .sku { font-family: monospace; font-weight: 700; color: #92400e; background: #fef3c7; padding: 3px 7px; border-radius: 4px; white-space: nowrap; }
+    .table-note { font-size: 0.82rem; color: var(--text-muted); margin-top: 12px; text-align: center; }
 
     /* Quality & Compliance */
     .tech-bg { background: var(--bg-light); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
@@ -135,7 +138,10 @@
       align-items: start;
     }
     .leader-box h3 { color: var(--gold); font-size: 1.3rem; margin-bottom: 10px; }
-    .leader-box p { color: #d1d5db; font-size: 0.93rem; }
+    .leader-box p { color: #d1d5db; font-size: 0.93rem; margin-bottom: 10px; }
+    .leader-box ul { list-style: none; color: #d1d5db; font-size: 0.93rem; }
+    .leader-box li { padding: 5px 0 5px 18px; position: relative; }
+    .leader-box li::before { content: "\2713"; color: var(--gold); position: absolute; left: 0; }
 
     /* Request Samples & Contact */
     .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
@@ -144,7 +150,23 @@
     .contact-card p { font-size: 0.93rem; margin-bottom: 10px; color: #374151; }
     .mail-link { color: #b45309; font-weight: 600; text-decoration: underline; }
 
+    form label { display: block; font-size: 0.85rem; font-weight: 600; margin: 12px 0 4px; color: #374151; }
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      background: #ffffff;
+    }
+    form textarea { min-height: 90px; resize: vertical; }
+    form button { margin-top: 18px; width: 100%; }
+    .form-msg { margin-top: 12px; font-size: 0.85rem; color: #065f46; display: none; }
+
     footer { background: #0b0d10; color: #9ca3af; text-align: center; padding: 24px 0; font-size: 0.85rem; }
+    footer p + p { margin-top: 6px; font-size: 0.78rem; }
+
     @media (max-width: 640px) {
       .hero h1 { font-size: 1.75rem; }
       section { padding: 40px 0; }
@@ -238,4 +260,224 @@
               <td>Eyeshadows, highlighters, nail lacquers</td>
             </tr>
             <tr>
-        </html>
+              <td><span class="sku">RUGE-PP-103</span></td>
+              <td><strong>Champagne Gold</strong></td>
+              <td>Mica (CI 77019), Titanium Dioxide (CI 77891), Iron Oxides (CI 77491)</td>
+              <td>10 – 60 &mu;m</td>
+              <td>Highlighters, lipsticks, eyeshadows</td>
+            </tr>
+            <tr>
+              <td><span class="sku">RUGE-PP-104</span></td>
+              <td><strong>Rose Gold Shimmer</strong></td>
+              <td>Mica (CI 77019), Titanium Dioxide (CI 77891), Iron Oxides (CI 77491)</td>
+              <td>10 – 45 &mu;m</td>
+              <td>Blushes, lip glosses, body shimmer</td>
+            </tr>
+            <tr>
+              <td><span class="sku">RUGE-PP-105</span></td>
+              <td><strong>Copper Glow</strong></td>
+              <td>Mica (CI 77019), Iron Oxides (CI 77491), Titanium Dioxide (CI 77891)</td>
+              <td>10 – 60 &mu;m</td>
+              <td>Bronzers, eyeshadows, nail lacquers</td>
+            </tr>
+            <tr>
+              <td><span class="sku">RUGE-PP-106</span></td>
+              <td><strong>Bronze Sunset Pearl</strong></td>
+              <td>Mica (CI 77019), Iron Oxides (CI 77491, CI 77499), Titanium Dioxide (CI 77891)</td>
+              <td>10 – 60 &mu;m</td>
+              <td>Bronzers, contour powders, eyeliners</td>
+            </tr>
+            <tr>
+              <td><span class="sku">RUGE-IO-201</span></td>
+              <td><strong>Purified Yellow Iron Oxide</strong></td>
+              <td>Iron Oxides (CI 77492)</td>
+              <td>Micronized (per COA)</td>
+              <td>Foundations, concealers, skin-tone matching</td>
+            </tr>
+            <tr>
+              <td><span class="sku">RUGE-IO-202</span></td>
+              <td><strong>Purified Red Iron Oxide</strong></td>
+              <td>Iron Oxides (CI 77491)</td>
+              <td>Micronized (per COA)</td>
+              <td>Lipsticks, blushes, foundations</td>
+            </tr>
+            <tr>
+              <td><span class="sku">RUGE-IO-203</span></td>
+              <td><strong>Purified Black Iron Oxide</strong></td>
+              <td>Iron Oxides (CI 77499)</td>
+              <td>Micronized (per COA)</td>
+              <td>Eyeliners, mascaras, brow products</td>
+            </tr>
+            <tr>
+              <td><span class="sku">RUGE-IO-204</span></td>
+              <td><strong>Universal Brown Iron Oxide Blend</strong></td>
+              <td>Iron Oxides (CI 77491, CI 77492, CI 77499)</td>
+              <td>Micronized (per COA)</td>
+              <td>Brow powders, contour, foundation shade adjustment</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Custom shades, particle-size cuts and private-label packing available on request.</p>
+    </div>
+  </section>
+
+  <!-- Section 2: Quality & Compliance -->
+  <section id="quality" class="page-section tech-bg">
+    <div class="container">
+      <div class="section-title">
+        <h2>Quality &amp; Compliance</h2>
+        <p>Every lot is tested, documented and traceable before it leaves our facility.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card">
+          <h3>Heavy-Metal Testing</h3>
+          <p>Each batch is verified by ICP-MS against cosmetic limits for lead, arsenic, mercury and cadmium, with results issued on the Certificate of Analysis.</p>
+        </div>
+        <div class="card">
+          <h3>Regulatory Alignment</h3>
+          <p>Materials are supplied to meet US FDA color-additive and EU Cosmetics Regulation requirements. Regulatory documents are available for your formulation team.</p>
+        </div>
+        <div class="card">
+          <h3>Particle &amp; Shade Control</h3>
+          <p>Particle size distribution (D10 / D50 / D90) and optical shade are checked lot by lot to keep color and effect consistent across repeat orders.</p>
+        </div>
+        <div class="card">
+          <h3>Ethical Mica Sourcing</h3>
+          <p>Mica is sourced with Responsible Mica Initiative aligned traceability, supporting your brand's sustainability and supply-chain audits.</p>
+        </div>
+        <div class="card">
+          <h3>Documentation Pack</h3>
+          <p>COA, MSDS/SDS, TDS, INCI declaration and origin documents accompany every shipment on request.</p>
+        </div>
+        <div class="card">
+          <h3>Batch Traceability</h3>
+          <p>Every drum carries a lot number linked to raw-material records, so any batch can be traced end to end.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Technical Desk -->
+  <section id="leadership" class="page-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Technical Desk</h2>
+        <p>Formulation-level support for R&amp;D chemists and sourcing teams.</p>
+      </div>
+      <div class="leader-box">
+        <div>
+          <h3>Technical Support</h3>
+          <p>Our technical team helps you choose grades, match shades and troubleshoot dispersion or stability in pressed powders, liquids and lip products.</p>
+          <p>Send us your target shade or reference sample and we will recommend a starting grade and usage level.</p>
+        </div>
+        <div>
+          <h3>What We Help With</h3>
+          <ul>
+            <li>Shade matching and custom blends</li>
+            <li>Particle-size selection by product type</li>
+            <li>Regulatory and INCI documentation</li>
+            <li>Sample-to-bulk scale-up</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Supply &amp; Logistics</h3>
+          <p>Neutral packing in 5 kg to 25 kg drums, dispatched by air cargo from Mumbai. R&amp;D samples ship by courier within 48 hours of confirmation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Request Samples -->
+  <section id="contact" class="page-section tech-bg">
+    <div class="container">
+      <div class="section-title">
+        <h2>Request Samples &amp; Quotation</h2>
+        <p>Tell us what you are developing and we will respond with a sample plan and pricing.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h4>Send an Enquiry</h4>
+          <form id="enquiryForm" onsubmit="sendEnquiry(event)">
+            <label for="name">Your name</label>
+            <input type="text" id="name" required />
+            <label for="company">Company</label>
+            <input type="text" id="company" required />
+            <label for="email">Business email</label>
+            <input type="email" id="email" required />
+            <label for="country">Country</label>
+            <input type="text" id="country" />
+            <label for="interest">I am interested in</label>
+            <select id="interest">
+              <option>10-Shade R&amp;D Sample Kit</option>
+              <option>Pearl Pigments</option>
+              <option>Purified Iron Oxides</option>
+              <option>Custom shade / private label</option>
+            </select>
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Application, target shade, monthly volume..."></textarea>
+            <button type="submit" class="btn-primary">Send Enquiry</button>
+            <p class="form-msg" id="formMsg">Opening your email app with the enquiry filled in.</p>
+          </form>
+        </div>
+        <div class="contact-card">
+          <h4>Contact Details</h4>
+          <p><strong>Rise Up Global Exim</strong></p>
+          <p>Email: <a class="mail-link" href="mailto:info@yourdomain.com">info@yourdomain.com</a></p>
+          <p>Phone / WhatsApp: +91 00000 00000</p>
+          <p>Location: Maharashtra, India</p>
+          <p>Dispatch hub: Mumbai Air Cargo</p>
+          <p>Business hours: Mon – Sat, 10:00 – 18:00 IST</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Rise Up Global Exim. All rights reserved.</p>
+      <p>Product specifications are indicative. Refer to the Certificate of Analysis for each lot.</p>
+    </div>
+  </footer>
+
+  <script>
+    function showTab(id, btn) {
+      var sections = document.querySelectorAll('.page-section');
+      var intro = document.querySelectorAll('.hero, .trust-strip');
+
+      document.querySelectorAll('.nav-btn').forEach(function (b) {
+        b.classList.remove('active');
+        var oc = b.getAttribute('onclick') || '';
+        if (oc.indexOf("'" + id + "'") > -1) { b.classList.add('active'); }
+      });
+
+      if (id === 'all') {
+        sections.forEach(function (s) { s.style.display = ''; });
+        intro.forEach(function (el) { el.style.display = ''; });
+      } else {
+        intro.forEach(function (el) { el.style.display = 'none'; });
+        sections.forEach(function (s) {
+          s.style.display = (s.id === id) ? '' : 'none';
+        });
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function sendEnquiry(e) {
+      e.preventDefault();
+      var v = function (i) { return document.getElementById(i).value; };
+      var subject = 'Enquiry: ' + v('interest') + ' - ' + v('company');
+      var body =
+        'Name: ' + v('name') + '\n' +
+        'Company: ' + v('company') + '\n' +
+        'Email: ' + v('email') + '\n' +
+        'Country: ' + v('country') + '\n' +
+        'Interest: ' + v('interest') + '\n\n' +
+        v('message');
+      document.getElementById('formMsg').style.display = 'block';
+      window.location.href = 'mailto:info@yourdomain.com?subject=' +
+        encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    }
+  </script>
+</body>
+</html>
